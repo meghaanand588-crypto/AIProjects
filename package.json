@@ -1,0 +1,33 @@
+{
+  "name": "local-llm-test-gen-buddy",
+  "displayName": "LocalLLMTestGenBuddy",
+  "description": "Generate functional and non-functional test cases with local or cloud LLM providers.",
+  "version": "0.1.0",
+  "publisher": "local-dev",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Testing"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "localLLMTestGenBuddy.open",
+        "title": "LocalLLMTestGenBuddy: Open Test Generator"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "npm run compile && node --test dist/test/**/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/vscode": "^1.90.0",
+    "typescript": "^5.7.2"
+  }
+}
