@@ -26,3 +26,10 @@ A VS Code extension that generates functional and non-functional test cases from
 - Local history persistence.
 - CSV export.
 - Provider connection testing.
+
+## Project Protocol Documents
+
+- [task_plan.md](task_plan.md)
+- [findings.md](findings.md)
+- [progress.md](progress.md)
+- [context.md](context.md)
